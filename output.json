@@ -1,0 +1,382 @@
+[
+    {
+        "text": "cosc1:10/02/2026",
+        "confidence": 0.7775406241416931,
+        "box": [
+            660,
+            0,
+            872,
+            32
+        ]
+    },
+    {
+        "text": "e Se",
+        "confidence": 0.3957955241203308,
+        "box": [
+            39,
+            47,
+            183,
+            68
+        ]
+    },
+    {
+        "text": "Sreclekshmi.s",
+        "confidence": 0.8927740454673767,
+        "box": [
+            537,
+            47,
+            759,
+            89
+        ]
+    },
+    {
+        "text": "Patient's Name",
+        "confidence": 0.9603751301765442,
+        "box": [
+            37,
+            67,
+            174,
+            89
+        ]
+    },
+    {
+        "text": "smmwol/ag",
+        "confidence": 0.4726547598838806,
+        "box": [
+            37,
+            101,
+            209,
+            125
+        ]
+    },
+    {
+        "text": "18108/1996",
+        "confidence": 0.9500449299812317,
+        "box": [
+            537,
+            100,
+            678,
+            143
+        ]
+    },
+    {
+        "text": "/90",
+        "confidence": 0.5359168648719788,
+        "box": [
+            695,
+            96,
+            885,
+            127
+        ]
+    },
+    {
+        "text": "Date of Birth / Age",
+        "confidence": 0.9635429382324219,
+        "box": [
+            36,
+            122,
+            208,
+            146
+        ]
+    },
+    {
+        "text": "Female/Male",
+        "confidence": 0.9967540502548218,
+        "box": [
+            691,
+            120,
+            872,
+            147
+        ]
+    },
+    {
+        "text": "@&6",
+        "confidence": 0.6725322604179382,
+        "box": [
+            36,
+            152,
+            320,
+            174
+        ]
+    },
+    {
+        "text": "Sudharsanan , father",
+        "confidence": 0.9119982719421387,
+        "box": [
+            543,
+            155,
+            833,
+            193
+        ]
+    },
+    {
+        "text": "Name of Guardian & Relationship",
+        "confidence": 0.9793779850006104,
+        "box": [
+            34,
+            172,
+            338,
+            195
+        ]
+    },
+    {
+        "text": "aloa",
+        "confidence": 0.42758774757385254,
+        "box": [
+            33,
+            202,
+            160,
+            226
+        ]
+    },
+    {
+        "text": "Single/Married/Window",
+        "confidence": 0.9352255463600159,
+        "box": [
+            524,
+            198,
+            815,
+            227
+        ]
+    },
+    {
+        "text": "Marital Status",
+        "confidence": 0.9993810057640076,
+        "box": [
+            32,
+            223,
+            163,
+            247
+        ]
+    },
+    {
+        "text": "Widower/Divorcee",
+        "confidence": 0.9979572296142578,
+        "box": [
+            527,
+            222,
+            735,
+            246
+        ]
+    },
+    {
+        "text": "@ & m (e a@)",
+        "confidence": 0.6029523015022278,
+        "box": [
+            37,
+            255,
+            426,
+            277
+        ]
+    },
+    {
+        "text": "Nationality & Passport No. (Foreigners only)",
+        "confidence": 0.9957435727119446,
+        "box": [
+            35,
+            274,
+            437,
+            300
+        ]
+    },
+    {
+        "text": "ccolelovo, Dnin gn",
+        "confidence": 0.5819063186645508,
+        "box": [
+            539,
+            310,
+            873,
+            352
+        ]
+    },
+    {
+        "text": "mepsoacnabolemm",
+        "confidence": 0.5126758217811584,
+        "box": [
+            28,
+            326,
+            255,
+            347
+        ]
+    },
+    {
+        "text": "Present address",
+        "confidence": 0.9946224689483643,
+        "box": [
+            28,
+            346,
+            171,
+            366
+        ]
+    },
+    {
+        "text": "Drmo, Dr20",
+        "confidence": 0.4340803623199463,
+        "box": [
+            543,
+            349,
+            865,
+            388
+        ]
+    },
+    {
+        "text": "C 66/",
+        "confidence": 0.5496476292610168,
+        "box": [
+            27,
+            395,
+            312,
+            417
+        ]
+    },
+    {
+        "text": "9988 776655",
+        "confidence": 0.9365310668945312,
+        "box": [
+            550,
+            402,
+            808,
+            440
+        ]
+    },
+    {
+        "text": "Phone No. (Mobile/Land)",
+        "confidence": 0.9965786933898926,
+        "box": [
+            27,
+            417,
+            259,
+            438
+        ]
+    },
+    {
+        "text": "5-60wi",
+        "confidence": 0.5990892052650452,
+        "box": [
+            25,
+            450,
+            123,
+            470
+        ]
+    },
+    {
+        "text": "abe@gmait-con",
+        "confidence": 0.7943500876426697,
+        "box": [
+            555,
+            449,
+            819,
+            497
+        ]
+    },
+    {
+        "text": "E-mail ID:",
+        "confidence": 0.9641362428665161,
+        "box": [
+            25,
+            470,
+            127,
+            490
+        ]
+    },
+    {
+        "text": "BCM OSOM",
+        "confidence": 0.3395129442214966,
+        "box": [
+            25,
+            500,
+            357,
+            523
+        ]
+    },
+    {
+        "text": "OoroMos Ca@ & CaDnd mM",
+        "confidence": 0.4762541651725769,
+        "box": [
+            24,
+            518,
+            311,
+            540
+        ]
+    },
+    {
+        "text": "mugnrbeommb, 88 7766 5544",
+        "confidence": 0.8040512800216675,
+        "box": [
+            544,
+            517,
+            911,
+            557
+        ]
+    },
+    {
+        "text": "Emergency Contact Person's Name & Phone No.",
+        "confidence": 0.9992265701293945,
+        "box": [
+            24,
+            538,
+            460,
+            563
+        ]
+    },
+    {
+        "text": "Oa 62M 60S Ca",
+        "confidence": 0.49292728304862976,
+        "box": [
+            23,
+            570,
+            293,
+            592
+        ]
+    },
+    {
+        "text": "covtzonr.",
+        "confidence": 0.5377727150917053,
+        "box": [
+            549,
+            575,
+            776,
+            619
+        ]
+    },
+    {
+        "text": "Name of Referred Doctor",
+        "confidence": 0.9982132911682129,
+        "box": [
+            23,
+            591,
+            258,
+            614
+        ]
+    },
+    {
+        "text": "60B 6 2a0 06S C@",
+        "confidence": 0.45200106501579285,
+        "box": [
+            25,
+            622,
+            441,
+            645
+        ]
+    },
+    {
+        "text": "Broor!2:Ba2oomnd",
+        "confidence": 0.6307076215744019,
+        "box": [
+            555,
+            634,
+            816,
+            661
+        ]
+    },
+    {
+        "text": "Name of vour Preferred Doctor",
+        "confidence": 0.9730172753334045,
+        "box": [
+            28,
+            645,
+            310,
+            660
+        ]
+    }
+]

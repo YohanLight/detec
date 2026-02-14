@@ -1,0 +1,5 @@
+project_env_312/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
